@@ -1,0 +1,25 @@
+# --- R Specific Files ---
+.Rhistory
+.RData
+.Ruserdata
+# This is the folder to ignore, NOT the .Rproj file itself
+.Rproj.user/
+
+# --- Data Folder Strategy ---
+# Ignore all files in the data folder
+data/*
+# Do not ignore the .gitkeep file (keeps the folder structure alive on GitHub)
+!data/.gitkeep
+
+# --- Data Folder Strategy ---
+# Ignore all files in the data folder
+results/*
+# Do not ignore the .gitkeep file (keeps the folder structure alive on GitHub)
+!results/.gitkeep
+
+raw_data/*
+
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
