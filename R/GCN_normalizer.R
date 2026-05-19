@@ -19,8 +19,8 @@
 #' @return Corrected ASV table (found in data folder)
 #' 
 
-library(dplyr)
-library(tidyr)
+#library(dplyr)
+#library(tidyr)
 
 normalize_abundance_by_gcn <- function(abundance_df, asv_cn_map) {
   

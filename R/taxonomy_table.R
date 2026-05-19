@@ -1,5 +1,5 @@
-library(stringr)
-library(dplyr)
+#library(stringr)
+#library(dplyr)
 
 generate_clean_taxonomy <- function(input_path, output_path) {
   

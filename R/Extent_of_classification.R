@@ -1,4 +1,4 @@
-library(dplyr)
+#library(dplyr)
 
 get_taxonomy_extent <- function(tax_table) {
   # 1. Identify taxonomy columns (assuming columns 2 to 8)
